@@ -33,7 +33,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
     "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1449\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1450\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.26...7.5.8.27",
-    "DownloadCount": 3738805
+    "DownloadCount": 3738950
   },
   {
     "Author": "The Combat Reborn Team",
@@ -67,7 +67,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.17/latest.zip",
     "TestingAssemblyVersion": "7.5.8.17",
     "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1431\r\n* Misc fixes for various modules, added some zador and bozja modules, added timeline for Quantum by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1432\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.32...7.5.8.33",
-    "DownloadCount": 4130731
+    "DownloadCount": 4130870
   },
   {
     "Author": "The Combat Reborn Team",
@@ -96,7 +96,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 48670
+    "DownloadCount": 48671
   },
   {
     "Author": "The Combat Reborn Team",
@@ -126,7 +126,7 @@
     "AssemblyVersion": "7.5.0.3",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.0.3/EasyZoomReborn.zip",
     "Changelog": "## What's Changed\r\n* Added pr buildtest by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.2...7.5.0.3",
-    "DownloadCount": 64602
+    "DownloadCount": 64605
   },
   {
     "Author": "The Combat Reborn Team",
@@ -165,7 +165,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial to fix dialog issue by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/705\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.25...7.5.8.26",
-    "DownloadCount": 1303173
+    "DownloadCount": 1303470
   },
   {
     "Author": "The Combat Reborn Team",
@@ -259,7 +259,7 @@
     "AssemblyVersion": "7.5.8.6",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for various fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/42\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.5...7.5.8.6",
-    "DownloadCount": 89601
+    "DownloadCount": 89608
   },
   {
     "Author": "The Combat Reborn Team",
@@ -324,7 +324,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Added smaller window option, updated local hunt overlay by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 2403
+    "DownloadCount": 2404
   },
   {
     "Author": "Churin",
