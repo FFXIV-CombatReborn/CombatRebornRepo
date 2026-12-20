@@ -33,7 +33,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
     "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1451\r\n* Fix cycle defaults, RBMT update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1452\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.27...7.5.8.28",
-    "DownloadCount": 3740378
+    "DownloadCount": 3740435
   },
   {
     "Author": "The Combat Reborn Team",
@@ -67,7 +67,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.17/latest.zip",
     "TestingAssemblyVersion": "7.5.8.17",
     "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1433\r\n* BMR IPC update, minor fixes for some modules, added E10S and some skirmishes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1434\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.33...7.5.8.34",
-    "DownloadCount": 4132379
+    "DownloadCount": 4132440
   },
   {
     "Author": "The Combat Reborn Team",
@@ -126,7 +126,7 @@
     "AssemblyVersion": "7.5.0.3",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.0.3/EasyZoomReborn.zip",
     "Changelog": "## What's Changed\r\n* Added pr buildtest by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.2...7.5.0.3",
-    "DownloadCount": 64609
+    "DownloadCount": 64610
   },
   {
     "Author": "The Combat Reborn Team",
@@ -165,7 +165,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial to fix dialog issue by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/705\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.25...7.5.8.26",
-    "DownloadCount": 1305987
+    "DownloadCount": 1306082
   },
   {
     "Author": "The Combat Reborn Team",
