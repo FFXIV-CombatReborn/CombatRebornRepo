@@ -33,7 +33,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
     "Changelog": "## What's Changed\r\n* Update RBMT, treasure dungeon mob targeting, and config storage by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1453\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1454\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.28...7.5.8.29",
-    "DownloadCount": 3753576
+    "DownloadCount": 3754624
   },
   {
     "Author": "The Combat Reborn Team",
@@ -67,7 +67,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.17/latest.zip",
     "TestingAssemblyVersion": "7.5.8.17",
     "Changelog": "## What's Changed\r\n* RBMT update, config storage rework, and a some module work by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1436\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1437\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.34...7.5.8.35",
-    "DownloadCount": 4146980
+    "DownloadCount": 4147371
   },
   {
     "Author": "The Combat Reborn Team",
@@ -96,7 +96,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 48776
+    "DownloadCount": 48779
   },
   {
     "Author": "The Combat Reborn Team",
@@ -126,7 +126,7 @@
     "AssemblyVersion": "7.5.0.3",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.0.3/EasyZoomReborn.zip",
     "Changelog": "## What's Changed\r\n* Added pr buildtest by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.2...7.5.0.3",
-    "DownloadCount": 64669
+    "DownloadCount": 64671
   },
   {
     "Author": "The Combat Reborn Team",
@@ -165,7 +165,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
     "Changelog": "## What's Changed\r\n* Update ja.json by @KouGithub2022 in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/710\r\n* Hotfix for loading issue by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/711\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.28...7.5.8.29",
-    "DownloadCount": 1324217
+    "DownloadCount": 1324813
   },
   {
     "Author": "The Combat Reborn Team",
@@ -224,7 +224,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/releases/download/7.2.5.3/ZodiacBuddyReborn.zip",
     "TestingAssemblyVersion": "7.2.5.3",
     "Changelog": "## What's Changed\r\n* Update AutoDuty IPCs by @Deathbeyond87 in https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/compare/7.5.6.0...7.5.6.1",
-    "DownloadCount": 28098
+    "DownloadCount": 28101
   },
   {
     "Author": "The Combat Reborn Team",
@@ -259,7 +259,7 @@
     "AssemblyVersion": "7.5.8.7",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.7/latest.zip",
     "Changelog": "## What's Changed\r\n* RBMT update, fixes for tomestone lookups, config storage rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/43\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.6...7.5.8.7",
-    "DownloadCount": 91329
+    "DownloadCount": 91460
   },
   {
     "Author": "The Combat Reborn Team",
@@ -294,7 +294,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 10910
+    "DownloadCount": 10913
   },
   {
     "Author": "The Combat Reborn Team",
@@ -324,7 +324,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Added smaller window option, updated local hunt overlay by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 2518
+    "DownloadCount": 2520
   },
   {
     "Author": "Churin",
@@ -356,6 +356,6 @@
     "AssemblyVersion": "1.0.0.8",
     "DownloadLinkUpdate": "https://github.com/aventurescence/Understudy/releases/download/v1.0.0.8/latest.zip",
     "Changelog": "### chore: update Dalamud API level to 15 in pluginmanifest\r\n\n\n---\n*Assembly version: 1.0.0.8*\n\n\n**Full Changelog**: https://github.com/aventurescence/Understudy/compare/v1.0.0.7...v1.0.0.8",
-    "DownloadCount": 3848
+    "DownloadCount": 3849
   }
 ]
