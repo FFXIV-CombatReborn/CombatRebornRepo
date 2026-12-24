@@ -259,7 +259,7 @@
     "AssemblyVersion": "7.5.8.7",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.7/latest.zip",
     "Changelog": "## What's Changed\r\n* RBMT update, fixes for tomestone lookups, config storage rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/43\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.6...7.5.8.7",
-    "DownloadCount": 92792
+    "DownloadCount": 92794
   },
   {
     "Author": "The Combat Reborn Team",
