@@ -22,6 +22,7 @@ class Program
 		new KnownRepo("PassportCheckerReborn", "PassportCheckerReborn"),
 		new KnownRepo("NoSillyReborn", "NoSillyReborn"),
         new KnownRepo("HuntBuddyReborn", "HuntBuddyReborn"),
+		new KnownRepo("NavReborn", "NavReborn"),
         new KnownRepo("Understudy", "Understudy", "aventurescence")
 	];
 
