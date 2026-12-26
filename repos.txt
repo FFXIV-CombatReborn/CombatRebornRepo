@@ -7,4 +7,5 @@ FFXIV-CombatReborn/RebornToolbox
 FFXIV-CombatReborn/PassportCheckerReborn
 FFXIV-CombatReborn/NoSillyReborn
 FFXIV-CombatReborn/HuntBuddyReborn
+FFXIV-CombatReborn/NavReborn
 aventurescence/Understudy
