@@ -33,7 +33,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
     "Changelog": "## What's Changed\r\n* UI String cleanup by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1462\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1463\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1464\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1465\r\n* Various minor fixes, fix for dialog popup by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1466\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.35...7.5.8.36",
-    "DownloadCount": 3814368
+    "DownloadCount": 3814485
   },
   {
     "Author": "The Combat Reborn Team",
@@ -67,7 +67,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.17/latest.zip",
     "TestingAssemblyVersion": "7.5.8.17",
     "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1445\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.38...7.5.8.39",
-    "DownloadCount": 4183239
+    "DownloadCount": 4183276
   },
   {
     "Author": "The Combat Reborn Team",
@@ -96,7 +96,7 @@
     "AssemblyVersion": "7.5.8.6",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.6/latest.zip",
     "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.5...7.5.8.6",
-    "DownloadCount": 49939
+    "DownloadCount": 49941
   },
   {
     "Author": "The Combat Reborn Team",
@@ -165,7 +165,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
     "Changelog": "## What's Changed\r\n* Fixes for vendor navigation by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/726\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.39...7.5.8.40",
-    "DownloadCount": 1393606
+    "DownloadCount": 1393810
   },
   {
     "Author": "The Combat Reborn Team",
@@ -224,7 +224,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/releases/download/7.2.5.3/ZodiacBuddyReborn.zip",
     "TestingAssemblyVersion": "7.2.5.3",
     "Changelog": "## What's Changed\r\n* Update AutoDuty IPCs by @Deathbeyond87 in https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/compare/7.5.6.0...7.5.6.1",
-    "DownloadCount": 28345
+    "DownloadCount": 28346
   },
   {
     "Author": "The Combat Reborn Team",
@@ -259,7 +259,7 @@
     "AssemblyVersion": "7.5.8.8",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.8/latest.zip",
     "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.7...7.5.8.8",
-    "DownloadCount": 96837
+    "DownloadCount": 96841
   },
   {
     "Author": "The Combat Reborn Team",
@@ -294,7 +294,7 @@
     "AssemblyVersion": "7.5.8.5",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.5/latest.zip",
     "Changelog": "## What's Changed\r\n* RBMT update and configstore rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/10\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 11701
+    "DownloadCount": 11704
   },
   {
     "Author": "The Combat Reborn Team",
@@ -324,13 +324,13 @@
     "AssemblyVersion": "7.5.8.5",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.5/latest.zip",
     "Changelog": "## What's Changed\r\n* RBMT bump and configstore rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/5\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 3655
+    "DownloadCount": 3656
   },
   {
     "Author": "The Combat Reborn Team",
     "Name": "NavReborn",
     "InternalName": "NavReborn",
-    "Description": "Builds and queries Final Fantasy XIV zone navigation meshes and 3D flight volumes, with out-of-process building, path smoothing, movement control, and IPC endpoints.",
+    "Description": "Builds navigation meshes and 3D flight volumes for Final Fantasy XIV zones, finds paths through them, and moves your character along those paths. It can build meshes in a separate process and smooth the paths it finds, and other plugins can use it over IPC.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
@@ -352,16 +352,16 @@
     "LoadPriority": 0,
     "IsTestingExclusive": false,
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/NR_Icon.png",
-    "Punchline": "Navigation mesh builder, pathfinder, and movement controller.",
+    "Punchline": "Builds navigation meshes, finds paths and moves your character along them.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/NavReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.5/latest.zip",
-    "AssemblyVersion": "7.5.8.5",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.5/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.6/latest.zip",
+    "AssemblyVersion": "7.5.8.6",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.6/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/NavReborn/releases/download/7.5.8.1/latest.zip",
     "TestingAssemblyVersion": "7.5.8.1",
-    "Changelog": "## What's Changed\r\n* Add preload feature and fix for landing path generation by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NavReborn/pull/2\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NavReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 483
+    "Changelog": "## What's Changed\r\n* Better preloading, added first start tutorial, RBMT update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NavReborn/pull/3\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NavReborn/compare/7.5.8.5...7.5.8.6",
+    "DownloadCount": 486
   },
   {
     "Author": "Churin",
